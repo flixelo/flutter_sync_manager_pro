@@ -1,0 +1,15 @@
+name: flutter_sync_manager_pro_example
+description: Example app for flutter_sync_manager_pro
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_sync_manager_pro:
+    path: ../
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,26 @@
+name: flutter_sync_manager_pro
+description: Offline-first data synchronization engine with delta sync, conflict resolution, and background syncing for Flutter applications.
+version: 1.0.0
+homepage: https://github.com/flixelo/flutter_sync_manager_pro
+repository: https://github.com/flixelo/flutter_sync_manager_pro
+issue_tracker: https://github.com/flixelo/flutter_sync_manager_pro/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  shared_preferences: ^2.2.0
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  uuid: ^4.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
